@@ -1,4 +1,4 @@
-"""Module 3 tests: Belady's Anomaly.   Owner: <FULL NAME, INDEX NUMBER>"""
+"""Module 3 tests: Belady's Anomaly.   Owner: <Ernest Aboagye, 224IT02001287>"""
 import random
 import unittest
 
