@@ -1,0 +1,13 @@
+field,value
+name,Belady's Anomaly: the classic string
+description,FIFO has more faults with 4 frames than with 3.
+reference_string,1,2,3,4,1,2,5,1,2,3,4,5
+frames,3
+min_frames,3
+max_frames,6
+page_size,1024
+physical_frames,8
+virtual_pages,8
+tlb_size,2
+page_table,0:5,1:2,2:7,3:0
+addresses,100,1030,200,2048,1500,5000

@@ -1,0 +1,13 @@
+field,value
+name,Tricky edge case: a loop one page bigger than memory
+description,"LRU never hits with 3 frames. The addresses test the first and last byte of pages, frame 0, a TLB with one entry, and full memory."
+reference_string,1,2,3,4,1,2,3,4,1,2,3,4
+frames,3
+min_frames,1
+max_frames,6
+page_size,256
+physical_frames,2
+virtual_pages,4
+tlb_size,1
+page_table,0:1,1:0
+addresses,0,255,256,511,512,1023
