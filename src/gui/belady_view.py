@@ -1,7 +1,7 @@
 """
 Module name   : gui.belady_view (screen of Module 3)
 Description   : Shows page faults against frames and detects Belady's Anomaly.
-Module owner  : <FULL NAME, INDEX NUMBER>
+Module owner  : <ERNEST ABOAGYE, 224IT02001287>
 Main responsibilities:
     * Read the reference string and the range of frame counts.
     * Show the results table, the line chart and the explanation.

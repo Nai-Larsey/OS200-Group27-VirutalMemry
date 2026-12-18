@@ -1,7 +1,7 @@
 """
 Module name   : gui.paging_view (screen of Module 1)
 Description   : Shows paging address translation with a TLB.
-Module owner  : <FULL NAME, INDEX NUMBER>
+Module owner  : <EMMANUEL NAI LARSEY, 224IT02001290>
 Main responsibilities:
     * Read the settings and addresses and pass them to modules.paging_tlb.
     * Draw the translation path and explain it step by step.

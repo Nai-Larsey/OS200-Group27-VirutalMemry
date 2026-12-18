@@ -1,7 +1,7 @@
 """
 Module name   : gui.replacement_view (screen of Module 2)
 Description   : Plays back and compares FIFO, LRU, Optimal and Clock.
-Module owner  : <FULL NAME, INDEX NUMBER>
+Module owner  : <ISAAC EZRA, 224IT02001299>
 Main responsibilities:
     * Run all four algorithms on the same input.
     * Step forwards and backwards through one algorithm.

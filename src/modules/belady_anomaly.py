@@ -1,6 +1,7 @@
 """
 Module name   : modules.belady_anomaly (Module 3)
 Description   : Page faults against number of frames, and Belady's Anomaly.
+Module owner  : <ERNEST ABOAGYE, 224IT02001287>
 Main responsibilities:
     * Run an algorithm separately for every frame count in a range.
     * Detect every place where MORE frames gave MORE page faults.

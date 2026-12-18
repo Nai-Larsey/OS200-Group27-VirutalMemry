@@ -1,6 +1,7 @@
 """
 Module name   : modules.page_replacement (Module 2)
 Description   : Runs, compares and replays the page replacement algorithms.
+Module owner  : <ISAAC EZRA, 224IT02001299>
 Main responsibilities:
     * Run all four algorithms on the SAME reference string and frame count.
     * Keep the playback position used to step forwards and backwards.

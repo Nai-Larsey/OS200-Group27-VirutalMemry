@@ -1,4 +1,4 @@
-"""Module 2 tests: page replacement.   Owner: <Isaac Ezra, 224IT02001299>"""
+"""Module 2 tests: page replacement.   Owner: <ISAAC EZRA, 224IT02001299>"""
 import unittest
 from functools import lru_cache
 

@@ -1,7 +1,7 @@
 """
 Module name   : modules.paging_tlb (Module 1)
 Description   : Paging address translation with a Translation Lookaside Buffer.
-Module owner  : <Emmanuel Nai Larsey, 224IT02001290>
+Module owner  : <EMMANUEL NAI LARSEY, 224IT02001290>
 Main responsibilities:
     * Split a virtual address into a page number and an offset.
     * Look in the TLB, then (only after a miss) in the page table.

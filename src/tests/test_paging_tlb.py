@@ -1,4 +1,4 @@
-"""Module 1 tests: paging and the TLB.   Owner: <FULL NAME, INDEX NUMBER>"""
+"""Module 1 tests: paging and the TLB.   Owner: <EMMANUEL NAI LARSEY, 224IT02001290>"""
 import unittest
 from pathlib import Path
 

@@ -1,4 +1,4 @@
-"""Module 3 tests: Belady's Anomaly.   Owner: <Ernest Aboagye, 224IT02001287>"""
+"""Module 3 tests: Belady's Anomaly.   Owner: <ERNEST ABOAGYE, 224IT02001287>"""
 import random
 import unittest
 
